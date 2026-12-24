@@ -12,6 +12,8 @@ I'm a developer based in Morocco, interested in full-stack development, systems 
 
 | Project | Description | Technologies |
 | --- | --- | --- |
+| [Transcendence — MOQAF](https://github.com/M4rgs/ft_transcendence) | Collaborative full-stack marketplace connecting customers with trusted local service professionals. | JavaScript, React, web development |
+| [Webserv](https://github.com/abouabba/webserv) | HTTP/1.1 web server inspired by NGINX, covering socket networking, request handling, server configuration and CGI. | C++98, TCP/IP, HTTP, sockets, I/O multiplexing |
 | [Inception](https://github.com/abouabba/Inception) | Multi-container web infrastructure with a reverse proxy, application and database. | Docker, Docker Compose, NGINX, WordPress, MariaDB |
 | [Cub3D](https://github.com/abouabba/Cup_3D) | First-person raycasting graphics project with map parsing and texture rendering. | C, MiniLibX |
 | [Philosophers](https://github.com/abouabba/philo) | Concurrency and synchronization exercise inspired by the dining philosophers problem. | C, UNIX concurrency |
