@@ -1,38 +1,41 @@
-# 👋 Hi, I'm Abdessamad Bouabbadi
+# Hi, I'm Abdessamad Bouabbadi 👋
 
-<div align="center">
+**Software engineering student at 1337 Khouribga (42 Network) | Common Core completed**
 
-[![abouabba's 42 stats](https://badge.mediaplus.ma/greenbinary/abouabba)](https://github.com/oakoudad/badge42)
+I'm a developer based in Morocco, interested in full-stack development, systems programming and software engineering. My projects span low-level C programming, object-oriented C++, containerized infrastructure and web development.
 
-</div>
+**Currently seeking a six-month PFE internship in Full Stack Development or Software Engineering.**
 
----
+[![42 profile stats](https://badge.mediaplus.ma/greenbinary/abouabba)](https://github.com/oakoudad/badge42)
 
-## 🚀 About Me
+## Featured projects
 
-🎓 Student at **1337 Khouribga (42 Network)**  
-💻 Passionate about **systems programming**, **problem solving**, and **AI**  
-🌱 Always learning, building, and improving my engineering skills  
-🧠 Strong interest in low-level programming, algorithms, and performance
+| Project | Description | Technologies |
+| --- | --- | --- |
+| [Inception](https://github.com/abouabba/Inception) | Multi-container web infrastructure with a reverse proxy, application and database. | Docker, Docker Compose, NGINX, WordPress, MariaDB |
+| [Cub3D](https://github.com/abouabba/Cup_3D) | First-person raycasting graphics project with map parsing and texture rendering. | C, MiniLibX |
+| [Philosophers](https://github.com/abouabba/philo) | Concurrency and synchronization exercise inspired by the dining philosophers problem. | C, UNIX concurrency |
+| [C++ Modules](https://github.com/abouabba/CPP_09) | Object-oriented programming, templates, containers and sorting. | C++ |
+| [Push Swap](https://github.com/abouabba/PUSH_SWAP) | Sorting integers using two stacks and a restricted operation set. | C, algorithms |
+| [Libft](https://github.com/abouabba/libft_42) | Reusable C library for strings, memory and data structures. | C, Make |
 
----
+## Skills & interests
 
-## 🛠️ Skills & Technologies
+- **Languages:** C, C++, JavaScript, Python
+- **Web development:** HTML, CSS, JavaScript, React
+- **Systems:** Linux, UNIX processes, concurrency, memory management, networking
+- **Infrastructure:** Docker, Docker Compose, NGINX, MariaDB
+- **Engineering:** Algorithms, data structures, Git, debugging and problem solving
+- **Interests:** Full-stack applications, backend systems and AI
 
-- **Languages:** C, C++, Python, JavaScript
-- **Core Concepts:**  
-  - Memory management  
-  - Multithreading & processes  
-  - Semaphores & mutexes  
-  - Algorithms & data structures  
-- **Projects:** minishell, philosophers, cub3D, C++ modules ...
+## Learning & credentials
 
----
+- 1337 Khouribga / 42 Network — Common Core completed.
+- [C programming fundamentals certification](image.03BJG3.png).
 
-## 🏅 C Certification
+## Contact
 
-> ✅ Certified in C programming fundamentals
+- [LinkedIn](https://www.linkedin.com/in/abdessamad-bouabbadi-820000328/)
+- [GitHub repositories](https://github.com/abouabba?tab=repositories)
 
-<div align="center">
-  <img src="image.03BJG3.png" alt="C Certification - Abdessamad Bouabbadi" width="80%">
-</div>
+Open to PFE internship opportunities and collaborative software projects.
